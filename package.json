@@ -1,0 +1,23 @@
+{
+  "name": "best-odds-movers",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "prisma generate && next build",
+    "start": "next start",
+    "prisma:studio": "prisma studio"
+  },
+  "dependencies": {
+    "@prisma/client": "^5.20.0",
+    "@sendgrid/mail": "^7.7.0",
+    "next": "14.2.5",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "24.6.2",
+    "@types/react": "19.2.0",
+    "prisma": "^5.20.0",
+    "typescript": "^5.4.0"
+  }
+}
